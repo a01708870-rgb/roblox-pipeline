@@ -1,0 +1,15 @@
+{
+  "sorts": [
+    "top-playing-now",
+    "top-trending",
+    "up-and-coming",
+    "top-earning",
+    "top-rated",
+    "most-popular"
+  ],
+  "countries": ["all"],
+  "devices": ["computer"],
+  "watchlist_universe_ids": [],
+  "batch_size": 50,
+  "request_pause_seconds": 0.5
+}
